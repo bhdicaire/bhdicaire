@@ -18,12 +18,12 @@ repositories:
   "bhdicaire/pisetup": 1
   "bhdicaire/proxmoxsetup": 3
   "bhdicaire/publications": 2
-  "bhdicaire/repository-template": 16
+  "bhdicaire/repository-template": 17
   "bhdicaire/solarized": 6
   "bhdicaire/styleguide": 0
   "bhdicaire/thankyou": 1
   "bhdicaire/tobybookmarks": 2
-  "bhdicaire/visiostencils": 1042
+  "bhdicaire/visiostencils": 1045
   "vanityurls/.github": 0
   "vanityurls/code": 24
   "vanityurls/v8s-config": 0
